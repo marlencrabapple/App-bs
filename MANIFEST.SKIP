@@ -1,20 +1,28 @@
-dist
-vendor
-local
-\.carmel
-\.vscodde
-\.build
-_build
-\._logs
-authors
-script/(\._)?old
-TODO.md
-^MYMETA\.yml$
-^MYMETA\.json$^ppport\.h$
+#!include_default
+# Avoid configuration metadata file
+
+^src
+^.build
+^author
+^fatlib
+^bin
+^.carmel
+^.vscode
+^._.*
+^MYMETA\.
+
+# Avoid Module::Build generated and utility files.
+\bBuild$
+\bBuild.bat$
+\b_build
+\bBuild.COM$
+\bBUILD.COM$
+\bbuild.com$
+^MANIFEST\.SKIP
+
+# Avoid archives of this distribution
+\bApp-BS-[\d\.\_]+
+^ppport\.h$
 ^xshelper\.h$
-^MYMETA\.json$
-\._.+
-src\/.*$
-.*.tar.gz$
-.*.log
-^blib
+
+^local

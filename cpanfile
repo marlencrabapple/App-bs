@@ -55,7 +55,7 @@ requires 'Object::Pad::FieldAttr::Trigger';
 on 'test' => sub {
     requires 'Test::More',       '0.98';
     requires 'Test::CPAN::Meta', '0.25';
-    requires 'Test::Spellunker';
+    #requires 'Test::Spellunker';
     requires 'Test::MinimumVersion::Fast';
     requires 'Test::Pod';
 };

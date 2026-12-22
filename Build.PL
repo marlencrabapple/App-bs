@@ -85,7 +85,6 @@ my %args = (
         'Test::MinimumVersion::Fast' => '0',
         'Test::More' => '0.98',
         'Test::Pod' => '0',
-        'Test::Spellunker' => '0',
     },
 
     name            => 'App-BS',

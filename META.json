@@ -1,16 +1,16 @@
 {
    "abstract" : "Build system for PKGBUILD based Linux distributions",
    "author" : [
-      "Ian P Bradley <ian.bradley@studiocrabapple.com>"
+      "Ian P Bradley L<mailto:ian.bradley@studiocrabapple.com>"
    ],
    "dynamic_config" : 0,
-   "generated_by" : "Minilla/v3.1.29, CPAN::Meta::Converter version 2.150013",
+   "generated_by" : "Minilla/v3.3.2",
    "license" : [
       "perl_5"
    ],
    "meta-spec" : {
       "url" : "http://search.cpan.org/perldoc?CPAN::Meta::Spec",
-      "version" : 2
+      "version" : "2"
    },
    "name" : "App-BS",
    "no_index" : {
@@ -112,8 +112,7 @@
             "Test::CPAN::Meta" : "0.25",
             "Test::MinimumVersion::Fast" : "0",
             "Test::More" : "0.98",
-            "Test::Pod" : "0",
-            "Test::Spellunker" : "0"
+            "Test::Pod" : "0"
          }
       }
    },
@@ -129,8 +128,11 @@
          "web" : "https://github.com/marlencrabapple/App-bs"
       }
    },
-   "version" : "0.02_02",
+   "version" : "0.02_03",
    "x_authority" : "cpan:CRABAPP",
+   "x_contributors" : [
+      "Ian P Bradley <ian.bradley@studiocrabapple.com>"
+   ],
    "x_serialization_backend" : "JSON::PP version 4.16",
    "x_static_install" : 0
 }
